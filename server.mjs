@@ -1,0 +1,1 @@
+export { default } from "file:///C:/Users/usuario/OneDrive/Escritorio/quizz_app/client/node_modules/@nuxt/vite-builder/dist/runtime/vite-node.mjs"
